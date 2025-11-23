@@ -15,3 +15,6 @@ except ValueError:
 # Task 3 – Calculate yearly savings
 yearly_savings = amount * 52
 
+# Task 4 – Display the information (formatted to 2 decimal places)
+print(f"If you keep saving this amount every week, you'll save about ${yearly_savings:.2f} in one year!")
+print(f"Great job! You've saved ${amount:.2f} this week!")
