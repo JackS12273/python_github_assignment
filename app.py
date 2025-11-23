@@ -11,4 +11,7 @@ try:
 except ValueError:
     print("Please enter a valid number.")
     exit()
+    
+# Task 3 – Calculate yearly savings
+yearly_savings = amount * 52
 
